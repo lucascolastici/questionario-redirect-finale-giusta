@@ -4,15 +4,13 @@
   <meta charset="UTF-8">
   <title>Redirect Questionario Finale</title>
   <script>
-    function redirect() {
-      var links = [
-        "https://forms.gle/JZgjJhE7ENCMF5Pr8",
-        "https://forms.gle/4koQCKkAQJ4rV58i9"
-      ];
-      var randomIndex = Math.floor(Math.random() * links.length);
-      window.location.href = links[randomIndex];
-    }
+    var links = [
+      "https://forms.gle/JZgjJhE7ENCMF5Pr8",
+      "https://forms.gle/4koQCKkAQJ4rV58i9"
+    ];
+    window.location.href = links[Math.floor(Math.random() * links.length)];
   </script>
 </head>
+<body>
 </body>
 </html>
